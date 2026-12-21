@@ -1,12 +1,12 @@
 {
   "name": "discourse-graph",
-  "version": "0.1.1",
-  "description": "Stage Evidence candidates from papers and ground each one in the figure panel it reports. Works in Roam, Obsidian, or any discourse graph whose conventions the agent can read.",
+  "version": "0.2.0",
+  "description": "Stage Evidence and Claim candidates from papers, ground each finding in the figure panel it reports, and fetch the PDFs that needs. Works in Roam, Obsidian, or any discourse graph whose conventions the agent can read.",
   "author": {
     "name": "Discourse Graphs Project"
   },
   "homepage": "https://github.com/DiscourseGraphs/discourse-graph-skills",
   "repository": "https://github.com/DiscourseGraphs/discourse-graph-skills",
   "license": "CC-BY-4.0 AND MIT",
-  "keywords": ["discourse-graph", "evidence", "figures", "zotero", "roam", "obsidian"]
+  "keywords": ["discourse-graph", "evidence", "claims", "figures", "pdf", "open-access", "zotero", "roam", "obsidian"]
 }

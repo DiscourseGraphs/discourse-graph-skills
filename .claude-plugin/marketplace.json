@@ -1,6 +1,6 @@
 {
   "name": "discourse-graph-skills",
-  "description": "Agent skills for working with discourse graphs: staging evidence from papers and grounding it in figures.",
+  "description": "Agent skills for working with discourse graphs: staging evidence and claims from papers, grounding them in figures, and getting the PDFs.",
   "owner": {
     "name": "Discourse Graphs Project"
   },
@@ -8,7 +8,7 @@
     {
       "name": "discourse-graph",
       "source": "./plugins/discourse-graph",
-      "description": "Stage Evidence candidates from papers and ground each one in the figure panel it reports."
+      "description": "Stage Evidence and Claim candidates from papers, ground each finding in the figure panel it reports, and fetch the PDFs that needs."
     }
   ]
 }
